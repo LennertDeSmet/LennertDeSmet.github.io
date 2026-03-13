@@ -1,5 +1,9 @@
 const timelineData = [
     {
+        date: "February 19 2026",
+        content: "A <a href=\"https://aihub.org/2026/02/19/relational-neurosymbolic-markov-models/\" style=\"text-decoration:none\">blog post</a> was published on <a href=\"https://aihub.org/\" style=\"text-decoration:none\">AI Hub</a> about our paper \"Relational Neurosymbolic Markov Models\"."
+    },
+    {
         date: "January 1 2026",
         content: "Started as postdoctoral Researcher at DTAI, KU Leuven."
     },
