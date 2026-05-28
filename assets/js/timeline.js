@@ -1,5 +1,13 @@
 const timelineData = [
     {
+        date: "May 23 2026",
+        content: "I have been awarded a further 3-year postdoctoral fellowship from the <a href=\"https://www.fwo.be/\" style=\"text-decoration:none\">Research Foundation Flanders (FWO)</a> at the <a href=\"https://www.kuleuven.be/\" style=\"text-decoration:none\">KU Leuven</a> <a href=\"https://dtai.cs.kuleuven.be/\" style=\"text-decoration:none\">(DTAI)</a> that includes a 1-year exchange to <a href=\"https://www.ed.ac.uk/\" style=\"text-decoration:none\">University of Edinburgh</a> at the <a href=\"https://april-tools.github.io/\" style=\"text-decoration:none\">APRIL Lab</a>."
+    },
+    {
+        date: "March 17 2026",
+        content: "Attended the <a href=\"https://wasp-sweden.org/wallenberg-advanced-scientific-forum-2026/\" style=\"text-decoration:none\">Wallenberg Advanced Scientific Forum (WASF)</a> on the foundations of neurosymbolic AI (FANeSy) in <a href=\"https://www.ranasslott.se/en/home\", style=\"text-decoration:none\">Rånäs Castle, Sweden</a>."
+    },
+    {
         date: "February 19 2026",
         content: "A <a href=\"https://aihub.org/2026/02/19/relational-neurosymbolic-markov-models/\" style=\"text-decoration:none\">blog post</a> was published on <a href=\"https://aihub.org/\" style=\"text-decoration:none\">AI Hub</a> about our paper \"Relational Neurosymbolic Markov Models\"."
     },
@@ -10,6 +18,10 @@ const timelineData = [
     {
         date: "December 16 2025",
         content: "Obtained PhD in Computer Science from KU Leuven."
+    },
+    {
+        date: "June 25 2025",
+        content: "Awarded a one-year postdoctoral mandate from the KU Leuven Internal Funds starting January 2026."
     },
     {
         date: "January 17 2025",
