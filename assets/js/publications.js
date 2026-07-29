@@ -1,6 +1,23 @@
 const publicationsData = {
     conference_papers: [
         {
+            title: "How to Approximate Inference with Subtractive Mixture Models",
+            authors: [
+                { name: "Zellinger, L."},
+                { name: "Branchini, N.", url: "https://branchini.fun/" },
+                { name: "De Smet, L." },
+                { name: "Elvira, V.", url: "https://victorelvira.github.io/" },
+                { name: "Malkin, N.", url: "https://whitammer.github.io/" },
+                { name: "Vergari, A.", url: "https://april-tools.github.io/" }
+            ],
+            year: 2026,
+            venue: "Proceedings of the 29th International Conference on Artificial Intelligence and Statistics (AISTATS).",
+            links: [
+                { name: "Paper", url: "https://arxiv.org/pdf/2604.16714", icon: "fa-regular fa-file-pdf" },
+                { name: "Code", url: "https://github.com/april-tools/delta-vi", icon: "fa-brands fa-github" }
+            ]
+        },
+        {
             title: "Relational Neurosymbolic Markov Models",
             authors: [
                 { name: "De Smet, L." },
