@@ -1,6 +1,29 @@
 const publicationsData = {
     conference_papers: [
         {
+            title: "Flexible Neurosymbolic Inference via Multiple Bayesian Network Factorizations",
+            authors: [
+                { name: "Zombori, Z.", url: "https://mi.nemzetilabor.hu/people/zsolt-zombori/" },
+                { name: "Seibt, A." },
+                { name: "De Smet, L." },
+                { name: "De Raedt, L.", url: "https://wms.cs.kuleuven.be/people/lucderaedt/" }
+            ],
+            year: 2027,
+            venue: "In Proceedings of the 41st Annual AAAI Conference on Artificial Intelligence.",
+            links: []
+        },
+        {
+            title: "Approximate Bayesian Inference with Exchangeable Distributions for Neurosymbolic AI",
+            authors: [
+                { name: "De Smet, L." }
+            ],
+            year: 2026,
+            venue: "In Proceedings of the 40th International Conference on Neural Information Processing Systems (NeurIPS).",
+            links: [
+                { name: "Paper", url: "assets/papers/neurips2026.pdf", icon: "fa-regular fa-file-pdf" }
+            ]
+        },
+        {
             title: "How to Approximate Inference with Subtractive Mixture Models",
             authors: [
                 { name: "Zellinger, L."},

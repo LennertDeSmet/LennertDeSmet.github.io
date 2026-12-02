@@ -1,5 +1,17 @@
 const timelineData = [
     {
+        date: "December 2 2026",
+        content: "Paper \"Flexible Neurosymbolic Inference via Multiple Bayesian Network Factorizations\" accepted at AAAI 2027."
+    },
+    {
+        date: "September 25 2026",
+        content: "Paper \"<a href=\"assets/papers/neurips2026.pdf\" style=\"text-decoration:none\">Approximate Bayesian Inference with Exchangeable Distributions for Neurosymbolic AI</a>\" accepted at NeurIPS 2026."
+    },
+    {
+        date: "June 27 2026",
+        content: "Attended <a href=\"https://icaps26.icaps-conference.org/\" style=\"text-decoration:none\">ICAPS 2026</a> to present our previously accepted work \"Relational Neurosymbolic Markov Models\"."
+    },
+    {
         date: "May 23 2026",
         content: "I have been awarded a further 3-year postdoctoral fellowship from the <a href=\"https://www.fwo.be/\" style=\"text-decoration:none\">Research Foundation Flanders (FWO)</a> at the <a href=\"https://www.kuleuven.be/\" style=\"text-decoration:none\">KU Leuven</a> <a href=\"https://dtai.cs.kuleuven.be/\" style=\"text-decoration:none\">(DTAI)</a> that includes a 1-year exchange to <a href=\"https://www.ed.ac.uk/\" style=\"text-decoration:none\">University of Edinburgh</a> at the <a href=\"https://april-tools.github.io/\" style=\"text-decoration:none\">APRIL Lab</a>."
     },
