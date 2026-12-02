@@ -102,17 +102,22 @@ img {
 
 /* Timeline specific styles */
 .timeline-item {
-    margin-bottom: 20px;
+    padding-bottom: 20px;
     border-left: 2px solid #555;
     padding-left: 20px;
     position: relative;
 }
 
+.timeline-item:last-child {
+    padding-bottom: 0;
+}
+
+/* Centre the dot on the date line: 0.9em font at 1.5 line height. */
 .timeline-item::before {
     content: '';
     position: absolute;
     left: -6px;
-    top: 5px;
+    top: calc(0.675em - 5px);
     width: 10px;
     height: 10px;
     background-color: rgb(105, 237, 255);
