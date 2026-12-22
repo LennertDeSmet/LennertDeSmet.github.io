@@ -1,5 +1,9 @@
 const timelineData = [
     {
+        date: "December 21 2026",
+        content: "Paper \"Towards Zero-Shot Task Transfer with Neurosymbolic World Models\" accepted at AAMAS 2027."
+    },
+    {
         date: "December 2 2026",
         content: "Paper \"Flexible Neurosymbolic Inference via Multiple Bayesian Network Factorizations\" accepted at AAAI 2027."
     },

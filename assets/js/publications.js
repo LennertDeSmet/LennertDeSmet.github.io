@@ -1,6 +1,19 @@
 const publicationsData = {
     conference_papers: [
         {
+            title: "Towards Zero-Shot Task Transfer with Neurosymbolic World Models",
+            authors: [
+                { name: "Tamassia, I.", url: "https://www.isidorotamassia.com/" },
+                { name: "De Smet, L." },
+                { name: "Marra, G.", url: "https://www.giuseppemarra.com/" }
+            ],
+            year: 2027,
+            venue: "In Proceedings of the 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS).",
+            links: [
+                { name: "Paper", url: "https://arxiv.org/abs/2608.17959", icon: "fa-regular fa-file-pdf" }
+            ]
+        },
+        {
             title: "Flexible Neurosymbolic Inference via Multiple Bayesian Network Factorizations",
             authors: [
                 { name: "Zombori, Z.", url: "https://mi.nemzetilabor.hu/people/zsolt-zombori/" },
@@ -10,7 +23,9 @@ const publicationsData = {
             ],
             year: 2027,
             venue: "In Proceedings of the 41st Annual AAAI Conference on Artificial Intelligence.",
-            links: []
+            links: [
+                { name: "Paper", url: "https://arxiv.org/abs/2612.12455", icon: "fa-regular fa-file-pdf" }
+            ]
         },
         {
             title: "Approximate Bayesian Inference with Exchangeable Distributions for Neurosymbolic AI",
